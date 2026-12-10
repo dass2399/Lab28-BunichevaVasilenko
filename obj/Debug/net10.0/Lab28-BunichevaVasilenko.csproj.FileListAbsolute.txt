@@ -1,0 +1,15 @@
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\bin\Debug\net10.0\Lab28-BunichevaVasilenko.exe
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\bin\Debug\net10.0\Lab28-BunichevaVasilenko.deps.json
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\bin\Debug\net10.0\Lab28-BunichevaVasilenko.runtimeconfig.json
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\bin\Debug\net10.0\Lab28-BunichevaVasilenko.dll
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\bin\Debug\net10.0\Lab28-BunichevaVasilenko.pdb
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\obj\Debug\net10.0\Lab28-BunichevaVasilenko.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\obj\Debug\net10.0\Lab28-BunichevaVasilenko.AssemblyInfoInputs.cache
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\obj\Debug\net10.0\Lab28-BunichevaVasilenko.AssemblyInfo.cs
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\obj\Debug\net10.0\Lab28-BunichevaVasilenko.csproj.CoreCompileInputs.cache
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\obj\Debug\net10.0\Lab28-BunichevaVasilenko.sourcelink.json
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\obj\Debug\net10.0\Lab28-BunichevaVasilenko.dll
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\obj\Debug\net10.0\refint\Lab28-BunichevaVasilenko.dll
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\obj\Debug\net10.0\Lab28-BunichevaVasilenko.pdb
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\obj\Debug\net10.0\Lab28-BunichevaVasilenko.genruntimeconfig.cache
+C:\Users\PC\Documents\Lab28-BunichevaVasilenko\obj\Debug\net10.0\ref\Lab28-BunichevaVasilenko.dll
