@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab28-BunichevaVasilenko")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+417fe99bc64acf0cc951bd88d07259c89476a777")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6351b3a64adc2ec5c8b61af9c416ba58810409c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab28-BunichevaVasilenko")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab28-BunichevaVasilenko")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

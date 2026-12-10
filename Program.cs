@@ -152,3 +152,61 @@ void PrintSearchResult(string title, int index)
         Console.WriteLine($"{title}: первый индекс {index}");
     }
 }
+
+//самостоятельное задание вариант 2
+
+Console.WriteLine();
+Console.WriteLine("Сравнение числа проверок поиска");
+
+int[] sortedForCompare = CopyArray(numbers);
+BubbleSort(sortedForCompare);
+
+int linearIdx = LinearSearchWithChecks(sortedForCompare, target, out int linearChecks);
+int binaryIdx = BinarySearchFirstWithChecks(sortedForCompare, target, out int binaryChecks);
+
+Console.WriteLine($"Отсортированный массив: [{string.Join(" ", sortedForCompare)}]");
+Console.WriteLine($"Линейный поиск: индекс {linearIdx}, проверено позиций: {linearChecks}");
+Console.WriteLine($"Двоичный поиск: индекс {binaryIdx}, проверено позиций: {binaryChecks}");
+
+int LinearSearchWithChecks(int[] array, int target, out int checks)
+{
+    checks = 0;
+    for (int i = 0; i < array.Length; i++)
+    {
+        checks++;
+        if (array[i] == target)
+        {
+            return i;
+        }
+    }
+    return -1;
+}
+
+int BinarySearchFirstWithChecks(int[] array, int target, out int checks)
+{
+    checks = 0;
+    int left = 0;
+    int right = array.Length - 1;
+    int result = -1;
+
+    while (left <= right)
+    {
+        checks++;
+        int middle = left + (right - left) / 2;
+
+        if (array[middle] == target)
+        {
+            result = middle;
+            right = middle - 1;
+        }
+        else if (array[middle] < target)
+        {
+            left = middle + 1;
+        }
+        else
+        {
+            right = middle - 1;
+        }
+    }
+    return result;
+}
